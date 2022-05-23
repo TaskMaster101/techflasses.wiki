@@ -1,4 +1,6 @@
-# 5 Proven Marketing Strategies to Increase Online T-Shirt Business sales
+# 5 Proven Marketing Strategies to Increase Online T-Shirt Printing Business 
+
+![Proven Marketing strategy to increase online T-shirt Printing Business](https://drive.google.com/file/d/1LAa1UWdi_AFr3SD3QEDqVFFNwOPqJWG1/view)
 
 If you want to start an online t-shirt printing business, you need the best marketing strategies. You should have proven marketing strategies that increase your online sales.
 Here we discuss 5 proven marketing strategies that will grow your business.
